@@ -1,0 +1,109 @@
+/* .coderscult-title {
+    font-weight: 800;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 4rem;
+    letter-spacing: 0.05em;
+    justify-content: center;
+    gap: 0.25rem;
+  }
+  
+  @media (min-width: 640px) {
+    .coderscult-title {
+      font-size: 5rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .coderscult-title {
+      font-size: 6rem;
+    }
+  }
+  
+  .char-box {
+    font-family: monospace;
+    border: 2px dashed rgba(94, 234, 212, 0.15);
+    padding: 0 6px;
+    backdrop-filter: blur(4px);
+    background-color: rgba(15, 23, 42, 0.4); /* Dark glassy background */
+    /* border-radius: 0.5rem;
+    display: inline-block;
+    overflow: hidden;
+  }
+   */
+  .char {
+    display: block;
+    text-align: center;
+    background: linear-gradient(to top, #67e8f9, #0f766e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1;
+    animation: float 2.5s ease-in-out infinite;
+    animation-delay: calc(var(--i) * 0.2s);
+  }
+  
+  /* floating animation */
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  } */
+  .coderscult-title {
+    font-weight: 800;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 4rem;
+    letter-spacing: 0.05em;
+    justify-content: center;
+    gap: 0.25rem;
+  }
+  
+  @media (min-width: 640px) {
+    .coderscult-title {
+      font-size: 5rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .coderscult-title {
+      font-size: 6rem;
+    }
+  }
+  
+  .char-box {
+    font-family: monospace;
+    border: 2px dashed rgba(94, 234, 212, 0.15);
+    padding: 0 6px;
+    backdrop-filter: blur(4px);
+    background-color: rgba(15, 23, 42, 0.4); /* Dark glassy background */
+    border-radius: 0.5rem;
+    display: inline-block;
+    overflow: hidden;
+  }
+  
+  .char {
+    display: block;
+    text-align: center;
+    background: linear-gradient(to top, #67e8f9, #0f766e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1;
+    animation: float 2.5s ease-in-out infinite;
+    animation-delay: calc(var(--i) * 0.2s);
+  }
+  
+  /* floating animation */
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+  
